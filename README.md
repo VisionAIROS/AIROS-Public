@@ -30,8 +30,8 @@ This public edition focuses on the **framework, governance, and alignment princi
 
 | File | Description |
 |------|--------------|
-| `docs/AIROS Framework (v1.2-Public).pdf` | Official conceptual whitepaper |
-| `docs/AIROS_Flow_v3_1.png` | Conceptual system architecture visual |
+| `AIROS Framework (v1.2-Public).pdf` | Official conceptual whitepaper |
+| `AIROS_Flow_v3_1.png` | Conceptual system architecture visual |
 | `ROADMAP.md` | Framework and governance roadmap |
 | `LICENSE` | License and attribution details |
 | `SECURITY.md` | Responsible disclosure and reporting guidelines |
