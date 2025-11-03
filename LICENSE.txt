@@ -1,0 +1,18 @@
+Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)
+
+This work — including all text, documentation, and conceptual frameworks — is licensed under the Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License.
+
+You are free to:
+• Share — copy and redistribute the material in any medium or format  
+• Attribution — credit VisionZeroAI (Pty) Ltd and link to the official repository.  
+
+You may NOT:
+• Use this material for commercial purposes.  
+• Modify, transform, or build upon this material.  
+• Redistribute modified versions without written consent from VisionZeroAI.  
+
+Full license text: https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+© 2025 VisionZeroAI (Pty) Ltd — www.visionzero.co.za  
+Author: Frans Werner Labuschagne  
+Document: AIROS Framework (v1.2-Public)
